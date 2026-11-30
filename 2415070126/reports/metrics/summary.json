@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-11-30T15:27:29",
+  "n_train": 4812,
+  "n_test": 1204,
+  "random_state": 42,
+  "best_regressor": "梯度提升 HistGB",
+  "regression_results": [
+    {
+      "模型": "梯度提升 HistGB",
+      "MAE": 0.1998,
+      "RMSE": 0.2577,
+      "R²": 0.2542,
+      "解释方差": 0.2542
+    },
+    {
+      "模型": "岭回归 Ridge",
+      "MAE": 0.2083,
+      "RMSE": 0.2639,
+      "R²": 0.218,
+      "解释方差": 0.2181
+    },
+    {
+      "模型": "随机森林 RF",
+      "MAE": 0.2159,
+      "RMSE": 0.2847,
+      "R²": 0.09,
+      "解释方差": 0.09
+    },
+    {
+      "模型": "基线(训练集均值)",
+      "MAE": 0.2535,
+      "RMSE": 0.2985,
+      "R²": -0.0003,
+      "解释方差": 0.0
+    }
+  ],
+  "best_classifier": "梯度提升 HistGB",
+  "classification_results": [
+    {
+      "模型": "梯度提升 HistGB",
+      "Accuracy": 0.7035,
+      "Macro-F1": 0.5798,
+      "Weighted-F1": 0.6728,
+      "F1_低供给(空站风险)": 0.711,
+      "F1_供给适中": 0.7918,
+      "F1_供给充足": 0.2364
+    },
+    {
+      "模型": "随机森林 RF",
+      "Accuracy": 0.6246,
+      "Macro-F1": 0.5461,
+      "Weighted-F1": 0.6212,
+      "F1_低供给(空站风险)": 0.6464,
+      "F1_供给适中": 0.7179,
+      "F1_供给充足": 0.274
+    },
+    {
+      "模型": "逻辑回归 Logistic",
+      "Accuracy": 0.7259,
+      "Macro-F1": 0.5273,
+      "Weighted-F1": 0.655,
+      "F1_低供给(空站风险)": 0.7409,
+      "F1_供给适中": 0.8145,
+      "F1_供给充足": 0.0264
+    },
+    {
+      "模型": "基线(多数类)",
+      "Accuracy": 0.5905,
+      "Macro-F1": 0.2475,
+      "Weighted-F1": 0.4385,
+      "F1_低供给(空站风险)": 0.0,
+      "F1_供给适中": 0.7426,
+      "F1_供给充足": 0.0
+    }
+  ],
+  "classification_report": {
+    "基线(多数类)": {
+      "低供给(空站风险)": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 275.0
+      },
+      "供给适中": {
+        "precision": 0.590531561461794,
+        "recall": 1.0,
+        "f1-score": 0.7425587467362924,
+        "support": 711.0
+      },
+      "供给充足": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 218.0
+      },
+      "accuracy": 0.590531561461794,
+      "macro avg": {
+        "precision": 0.196843853820598,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2475195822454308,
+        "support": 1204.0
+      },
+      "weighted avg": {
+        "precision": 0.3487275250825046,
+        "recall": 0.590531561461794,
+        "f1-score": 0.4385043761872956,
+        "support": 1204.0
+      }
+    },
+    "逻辑回归 Logistic": {
+      "低供给(空站风险)": {
+        "precision": 0.9010416666666666,
+        "recall": 0.6290909090909091,
+        "f1-score": 0.7408993576017131,
+        "support": 275.0
+      },
+      "供给适中": {
+        "precision": 0.6959122632103689,
+        "recall": 0.9817158931082982,
+        "f1-score": 0.8144690781796966,
+        "support": 711.0
+      },
+      "供给充足": {
+        "precision": 0.3333333333333333,
+        "recall": 0.013761467889908258,
+        "f1-score": 0.02643171806167401,
+        "support": 218.0
+      },
+      "accuracy": 0.7259136212624585,
+      "macro avg": {
+        "precision": 0.6434290877367895,
+        "recall": 0.5415227566963718,
+        "f1-score": 0.5272667179476945,
+        "support": 1204.0
+      },
+      "weighted avg": {
+        "precision": 0.6771152359988142,
+        "recall": 0.7259136212624585,
+        "f1-score": 0.6549808575279737,
+        "support": 1204.0
+      }
+    },
+    "随机森林 RF": {
+      "低供给(空站风险)": {
+        "precision": 0.6350877192982456,
+        "recall": 0.6581818181818182,
+        "f1-score": 0.6464285714285715,
+        "support": 275.0
+      },
+      "供给适中": {
+        "precision": 0.7128987517337032,
+        "recall": 0.7229254571026723,
+        "f1-score": 0.7178770949720671,
+        "support": 711.0
+      },
+      "供给充足": {
+        "precision": 0.2878787878787879,
+        "recall": 0.26146788990825687,
+        "f1-score": 0.27403846153846156,
+        "support": 218.0
+      },
+      "accuracy": 0.6245847176079734,
+      "macro avg": {
+        "precision": 0.5452884196369122,
+        "recall": 0.5475250550642491,
+        "f1-score": 0.5461147093130334,
+        "support": 1204.0
+      },
+      "weighted avg": {
+        "precision": 0.6181708563515418,
+        "recall": 0.6245847176079734,
+        "f1-score": 0.6211950633582903,
+        "support": 1204.0
+      }
+    },
+    "梯度提升 HistGB": {
+      "低供给(空站风险)": {
+        "precision": 0.8300970873786407,
+        "recall": 0.6218181818181818,
+        "f1-score": 0.7110187110187111,
+        "support": 275.0
+      },
+      "供给适中": {
+        "precision": 0.707641196013289,
+        "recall": 0.8987341772151899,
+        "f1-score": 0.79182156133829,
+        "support": 711.0
+      },
+      "供给充足": {
+        "precision": 0.3894736842105263,
+        "recall": 0.16972477064220184,
+        "f1-score": 0.2364217252396166,
+        "support": 218.0
+      },
+      "accuracy": 0.7034883720930233,
+      "macro avg": {
+        "precision": 0.6424039892008188,
+        "recall": 0.5634257098918579,
+        "f1-score": 0.5797539991988725,
+        "support": 1204.0
+      },
+      "weighted avg": {
+        "precision": 0.6780023692296258,
+        "recall": 0.7034883720930233,
+        "f1-score": 0.6728033320132111,
+        "support": 1204.0
+      }
+    }
+  },
+  "feature_columns": [
+    "capacity",
+    "distance_to_center_km",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "apparent_temperature",
+    "precipitation",
+    "wind_speed_10m",
+    "pressure_msl",
+    "day_length_hours",
+    "local_hour",
+    "hours_since_sunrise",
+    "hours_to_sunset",
+    "is_daylight",
+    "has_key",
+    "has_creditcard",
+    "has_transitcard",
+    "city",
+    "station_type",
+    "weather_code"
+  ]
+}

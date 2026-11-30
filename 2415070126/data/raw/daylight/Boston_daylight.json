@@ -1,0 +1,12 @@
+{
+  "sunrise": "2026-11-30T11:52:48+00:00",
+  "sunset": "2026-11-30T21:13:06+00:00",
+  "solar_noon": "2026-11-30T16:32:57+00:00",
+  "day_length": 33618,
+  "civil_twilight_begin": "2026-11-30T11:21:38+00:00",
+  "civil_twilight_end": "2026-11-30T21:44:16+00:00",
+  "nautical_twilight_begin": "2026-11-30T10:46:46+00:00",
+  "nautical_twilight_end": "2026-11-30T22:19:08+00:00",
+  "astronomical_twilight_begin": "2026-11-30T10:12:59+00:00",
+  "astronomical_twilight_end": "2026-11-30T22:52:55+00:00"
+}

@@ -1,0 +1,5 @@
+﻿city,date,day_length_hours,local_hour,hours_since_sunrise,hours_to_sunset,is_daylight
+NYC,2026-11-30,9.494,2,0.0,14.06,0
+DC,2026-11-30,9.666,2,0.0,14.35,0
+Boston,2026-11-30,9.338,2,0.0,13.78,0
+Chicago,2026-11-30,9.384,1,0.0,14.91,0

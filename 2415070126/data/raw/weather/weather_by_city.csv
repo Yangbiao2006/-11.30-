@@ -1,0 +1,5 @@
+﻿city,latitude,longitude,time,temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,pressure_msl
+NYC,40.7581,-73.9855,2026-11-30T02:15,11.8,83,8.1,0.5,61,23.4,1009.4
+DC,38.8977,-77.0365,2026-11-30T02:15,10.0,95,8.2,0.5,61,10.6,1007.5
+Boston,42.3521,-71.059,2026-11-30T02:15,5.5,88,3.1,0.0,3,6.7,1013.8
+Chicago,41.8819,-87.6278,2026-11-30T01:15,-0.3,83,-4.7,0.0,0,12.7,1012.6
